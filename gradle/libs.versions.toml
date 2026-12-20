@@ -6,7 +6,7 @@ compose = "1.13.1"
 coroutines = "1.11.0"
 javaTarget = "21"
 junitPlatform = "6.1.3"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 ksp = "2.3.15"
 layoutlib = "17.0.3"
 moshi = "1.15.2"
@@ -17,7 +17,7 @@ compileSdk = "37"
 [libraries]
 androidx-annotations = { module = "androidx.annotation:annotation", version = "1.11.0" }
 androidx-appcompat = { module = "androidx.appcompat:appcompat", version = "1.8.0" }
-androidx-activity = { module = "androidx.activity:activity", version = "1.13.0" }
+androidx-activity = { module = "androidx.activity:activity", version = "1.13.1" }
 androidx-compose-ui-android = { module = "androidx.compose.ui:ui-android", version.ref = "compose" }
 androidx-lifecycle-runtime = { module = "androidx.lifecycle:lifecycle-runtime-android", version = "2.11.1" }
 androidx-savedstate = { module = "androidx.savedstate:savedstate-android", version = "1.5.0" }
@@ -38,7 +38,7 @@ composeUi-uiTooling = { module = "androidx.compose.ui:ui-tooling" }
 guava = { module = "com.google.guava:guava", version = "33.7.2-jre" }
 
 kotlin-bom = { module = "org.jetbrains.kotlin:kotlin-bom", version.ref = "kotlin" }
-kotlinpoet-ksp = { module = "com.squareup:kotlinpoet-ksp", version = "2.4.0" }
+kotlinpoet-ksp = { module = "com.squareup:kotlinpoet-ksp", version = "2.5.0" }
 kotlin-compile-testing-ksp = { module = "dev.zacsweers.kctfork:ksp", version = "0.16.0" }
 kotlinx-coroutines-android = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-android", version.ref = "coroutines" }
 kotlinx-coroutines-test = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-test", version.ref = "coroutines" }
@@ -67,7 +67,6 @@ tools-layoutlib-runtime = { module = "com.android.tools.layoutlib:layoutlib-runt
 tools-ninepatch = { module = "com.android.tools:ninepatch", version.ref = "androidTools" }
 tools-sdkCommon = { module = "com.android.tools:sdk-common", version.ref = "androidTools" }
 
-trove4j = { module = "org.jetbrains.intellij.deps:trove4j", version = "1.0.20200330" }
 
 # Test libraries
 junit = { module = "junit:junit", version = "4.13.2" }
